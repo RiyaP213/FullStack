@@ -1,4 +1,3 @@
-````markdown
 # HTML — Revision Notes
 
 ## 1. What is HTML?
@@ -2255,4 +2254,3 @@ These changes only affect your local browser and do **not** modify the real webs
 
 </html>
 ```
-````
